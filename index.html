@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AVENGERS HQ | Earth's Mightiest Heroes</title>
+<style>
+:root{--red:#e62429;--blue:#1687d9;--ink:#080b12;--panel:#121925;--muted:#aab5c5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#17263d 0,transparent 35%),var(--ink);color:#f5f7fb;font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+header{position:sticky;top:0;z-index:5;background:#080b12eF;border-bottom:1px solid #263244;backdrop-filter:blur(12px);padding:14px 6%;display:flex;justify-content:space-between;align-items:center;gap:18px}
+.logo{font-weight:900;letter-spacing:2px}.logo span{color:var(--red)}nav{display:flex;gap:18px;flex-wrap:wrap}a{color:#dce7f5;text-decoration:none}a:hover{color:#ff5559}
+.hero{min-height:68vh;padding:90px 8%;display:grid;align-content:center;background:linear-gradient(90deg,#080b12 0%,#080b12d9 50%,#080b1255),radial-gradient(circle at 75% 40%,#254c75,#111827 45%,#080b12 75%)}
+.kicker{color:#ff6267;font-weight:bold;letter-spacing:4px}.hero h1{font-size:clamp(3rem,9vw,7rem);line-height:.95;margin:12px 0;letter-spacing:-4px}.hero h1 span{color:var(--red)}.hero p{max-width:620px;color:#c4cedb;font-size:1.1rem}.btn{display:inline-block;margin-top:16px;background:var(--red);padding:12px 20px;border-radius:5px;font-weight:bold;color:white;box-shadow:0 8px 25px #e6242940}
+section{padding:65px 8%;max-width:1250px;margin:auto}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap}h2{font-size:clamp(2rem,5vw,3rem);margin:0 0 8px}.sub{color:var(--muted);margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:25px}.card{background:linear-gradient(145deg,#172131,#0d131e);border:1px solid #2b394d;border-radius:12px;padding:22px;transition:.25s;position:relative;overflow:hidden}.card:hover{transform:translateY(-6px);border-color:var(--red);box-shadow:0 15px 40px #0008}.symbol{font-size:3.2rem}.card h3{margin:8px 0 2px;font-size:1.35rem}.role{color:#ff777b;font-size:.85rem;font-weight:bold;text-transform:uppercase;letter-spacing:1px}.card p{color:#bdc8d7}.more{display:none;border-top:1px solid #344154;padding-top:12px}.card.open .more{display:block}.smallbtn{background:#25354a;color:white;border:0;border-radius:5px;padding:9px 12px;cursor:pointer}
+.timeline{border-left:2px solid var(--red);margin:28px 0 0 10px;padding-left:24px}.event{margin:0 0 24px;position:relative;background:#111a27;border:1px solid #26364b;padding:16px 18px;border-radius:8px}.event:before{content:"";position:absolute;width:12px;height:12px;background:var(--red);border-radius:50%;left:-31px;top:22px}.year{color:#ff777b;font-weight:bold}
+.quizbox{background:linear-gradient(135deg,#17263a,#101722);border:1px solid #31435a;border-radius:14px;padding:25px;max-width:720px;margin-top:22px}.answers{display:grid;gap:10px;margin:18px 0}.answers button{background:#202e40;color:white;text-align:left;border:1px solid #3a4c63;border-radius:7px;padding:12px;cursor:pointer}.answers button:hover{border-color:#ff5a60}.feedback{min-height:28px;color:#ff9b9e;font-weight:bold}footer{text-align:center;color:#8997aa;border-top:1px solid #253143;padding:30px 8%;font-size:.9rem}
+.fade{animation:rise .8s ease both}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}.glow{animation:pulse 3s infinite}@keyframes pulse{50%{text-shadow:0 0 25px #e62429}}
+</style>
+</head>
+<body>
+<header><div class="logo">AVENGERS <span>HQ</span></div><nav><a href="#heroes">Heroes</a><a href="#timeline">Timeline</a><a href="#quiz">Quiz</a></nav></header>
+<main>
+<div class="hero"><div class="kicker fade">EARTH'S MIGHTIEST HEROES</div><h1 class="glow fade">AVENGERS<br><span>ASSEMBLE.</span></h1><p class="fade">Explore the original six Avengers, revisit key moments from the Marvel Cinematic Universe, and test your superhero knowledge.</p><a class="btn" href="#heroes">MEET THE TEAM ↓</a></div>
+<section id="heroes"><div class="section-head"><div><div class="kicker">THE ORIGINAL SIX</div><h2>Meet the heroes</h2><p class="sub">Six very different heroes. One team.</p></div></div><div class="grid">
+<article class="card"><div class="symbol">🦾</div><div class="role">Genius • Billionaire</div><h3>Iron Man</h3><p>Tony Stark uses his intelligence and powered armor to protect the world.</p><div class="more"><p>Known for engineering, quick thinking, and the arc reactor.</p></div><button class="smallbtn" onclick="toggle(this)">Explore hero</button></article>
+<article class="card"><div class="symbol">🛡️</div><div class="role">Super soldier</div><h3>Captain America</h3><p>Steve Rogers is a courageous leader guided by an unwavering sense of duty.</p><div class="more"><p>His shield and determination make him a symbol of hope.</p></div><button class="smallbtn" onclick="toggle(this)">Explore hero</button></article>
+<article class="card"><div class="symbol">⚡</div><div class="role">God of Thunder</div><h3>Thor</h3><p>The Asgardian prince commands lightning and wields extraordinary strength.</p><div class="more"><p>His journey is also about humility, family, and becoming worthy.</p></div><button class="smallbtn" onclick="toggle(this)">Explore hero</button></article>
+<article class="card"><div class="symbol">💚</div><div class="role">Scientist • Avenger</div><h3>Hulk</h3><p>Bruce Banner is a brilliant scientist whose emotions can unleash immense power.</p><div class="more"><p>He learns to balance his intellect and incredible strength.</p></div><button class="smallbtn" onclick="toggle(this)">Explore hero</button></article>
+<article class="card"><div class="symbol">🕷️</div><div class="role">Spy • Expert</div><h3>Black Widow</h3><p>Natasha Romanoff is a highly skilled spy, strategist, and close-combat expert.</p><div class="more"><p>Her courage and loyalty help hold the team together.</p></div><button class="smallbtn" onclick="toggle(this)">Explore hero</button></article>
+<article class="card"><div class="symbol">🏹</div><div class="role">Master archer</div><h3>Hawkeye</h3><p>Clint Barton is an expert marksman with remarkable focus and precision.</p><div class="more"><p>He proves that skill, trust, and teamwork matter just as much as superpowers.</p></div><button class="smallbtn" onclick="toggle(this)">Explore hero</button></article>
+</div></section>
+<section id="timeline"><div class="kicker">THE MCU JOURNEY</div><h2>Movie timeline</h2><p class="sub">A selection of key films featuring the Avengers and their world.</p><div class="timeline">
+<div class="event"><div class="year">2008</div><strong>Iron Man</strong><div>Tony Stark's story begins.</div></div>
+<div class="event"><div class="year">2011</div><strong>Thor</strong><div>The God of Thunder arrives on Earth.</div></div>
+<div class="event"><div class="year">2011</div><strong>Captain America: The First Avenger</strong><div>Steve Rogers becomes a super soldier.</div></div>
+<div class="event"><div class="year">2012</div><strong>The Avengers</strong><div>The original team assembles.</div></div>
+<div class="event"><div class="year">2015</div><strong>Avengers: Age of Ultron</strong><div>The team faces a powerful new threat.</div></div>
+<div class="event"><div class="year">2018</div><strong>Avengers: Infinity War</strong><div>The heroes confront Thanos.</div></div>
+<div class="event"><div class="year">2019</div><strong>Avengers: Endgame</strong><div>The Infinity Saga reaches its conclusion.</div></div>
+</div></section>
+<section id="quiz"><div class="kicker">TEST YOUR KNOWLEDGE</div><h2>Avengers quiz</h2><p class="sub">Answer five questions and see your score.</p><div class="quizbox"><div id="progress">Question 1 of 5</div><h3 id="question"></h3><div class="answers" id="answers"></div><div class="feedback" id="feedback"></div><button class="btn" id="next" onclick="nextQuestion()" style="display:none;border:0;cursor:pointer">Next question</button><div id="score"></div></div></section>
+</main><footer>Unofficial educational fan project. Not affiliated with or endorsed by Marvel or Disney. Character names and related properties belong to their respective owners.</footer>
+<script>
+function toggle(btn){btn.parentElement.classList.toggle('open');btn.textContent=btn.parentElement.classList.contains('open')?'Show less':'Explore hero'}
+const qs=[{q:'What is Iron Man’s real name?',a:['Steve Rogers','Tony Stark','Clint Barton'],c:1},{q:'Which hero uses a shield?',a:['Thor','Hulk','Captain America'],c:2},{q:'Who is known as the God of Thunder?',a:['Thor','Hawkeye','Iron Man'],c:0},{q:'What is Black Widow’s real name?',a:['Natasha Romanoff','Wanda Maximoff','Carol Danvers'],c:0},{q:'Which Avenger is a master archer?',a:['Hulk','Hawkeye','Captain America'],c:1}];
+let index=0,score=0,answered=false;
+function render(){answered=false;document.getElementById('progress').textContent=`Question ${index+1} of ${qs.length}`;document.getElementById('question').textContent=qs[index].q;document.getElementById('feedback').textContent='';document.getElementById('next').style.display='none';document.getElementById('score').textContent='';let box=document.getElementById('answers');box.innerHTML='';qs[index].a.forEach((a,i)=>{let b=document.createElement('button');b.textContent=a;b.onclick=()=>answer(i);box.appendChild(b)})}
+function answer(i){if(answered)return;answered=true;let right=i===qs[index].c;if(right)score++;document.getElementById('feedback').textContent=right?'Correct! Nice work.':'Not quite — the correct answer is '+qs[index].a[qs[index].c]+'.';[...document.querySelectorAll('#answers button')].forEach(b=>b.disabled=true);document.getElementById('next').textContent=index===qs.length-1?'See my score':'Next question';document.getElementById('next').style.display='inline-block'}
+function nextQuestion(){if(index<qs.length-1){index++;render()}else{document.getElementById('question').textContent='Quiz complete!';document.getElementById('answers').innerHTML='';document.getElementById('feedback').textContent='';document.getElementById('progress').textContent='AVENGERS HQ';document.getElementById('next').style.display='none';document.getElementById('score').textContent=`Your score: ${score} / ${qs.length}`;let b=document.createElement('button');b.className='btn';b.textContent='Play again';b.onclick=()=>{index=0;score=0;render()};document.getElementById('score').appendChild(b)}}
+render();
+</script></body></html>
